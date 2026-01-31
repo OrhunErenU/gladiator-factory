@@ -1,0 +1,17 @@
+{
+  "name": "gladiator-factory-backend",
+  "version": "1.0.0",
+  "description": "Express backend for Gladiator Factory",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.72.1",
+    "cors": "^2.8.6",
+    "dotenv": "^16.6.1",
+    "express": "^4.22.1",
+    "viem": "^2.45.1"
+  }
+}
